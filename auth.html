@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>FitSync AI - Account</title>
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  >
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="auth.css"
+  >
+
+</head>
+
+
+<body>
+
+
+  <div class="auth-layout">
+
+
+    <!-- =========================
+         LEFT PANEL
+    ========================== -->
+
+    <aside class="auth-sidebar">
+
+      <a
+        href="index.html"
+        class="auth-logo"
+      >
+        🏋️ <span>FitSync</span>
+      </a>
+
+
+      <div class="sidebar-content">
+
+        <h1>
+
+          Your Fitness
+
+          <span>
+            Journey Starts
+          </span>
+
+          Today
+
+        </h1>
+
+
+        <p>
+
+          Track your nutrition, workouts and progress
+          while receiving personalized insights based
+          on your fitness journey.
+
+        </p>
+
+
+        <div class="sidebar-features">
+
+          <div>
+            <span>🏋️</span>
+            Smart workout tracking
+          </div>
+
+          <div>
+            <span>🥗</span>
+            Nutrition and macro tracking
+          </div>
+
+          <div>
+            <span>📊</span>
+            Progress analytics
+          </div>
+
+          <div>
+            <span>🤖</span>
+            Personalized AI insights
+          </div>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+
+    <!-- =========================
+         RIGHT PANEL
+    ========================== -->
+
+    <main class="auth-main">
+
+
+      <div class="auth-container">
+
+
+        <!-- =========================
+             AUTH TABS
+        ========================== -->
+
+        <div class="auth-tabs">
+
+          <button
+            class="auth-tab active"
+            data-mode="signin"
+          >
+            Sign In
+          </button>
+
+          <button
+            class="auth-tab"
+            data-mode="signup"
+          >
+            Join FitSync
+          </button>
+
+        </div>
+
+
+        <!-- =========================
+             SIGN IN
+        ========================== -->
+
+        <section
+          class="auth-view active"
+          id="signinView"
+        >
+
+
+          <div class="auth-heading">
+
+            <h2>
+              Welcome back
+            </h2>
+
+            <p>
+              Sign in to continue your fitness journey
+            </p>
+
+          </div>
+
+
+          <form id="signinForm">
+
+
+            <div class="form-group">
+
+              <label for="loginEmail">
+                Email Address
+              </label>
+
+              <input
+                id="loginEmail"
+                type="email"
+                placeholder="you@example.com"
+                required
+              >
+
+            </div>
+
+
+            <div class="form-group">
+
+              <div class="label-row">
+
+                <label for="loginPassword">
+                  Password
+                </label>
+
+                <a href="#">
+                  Forgot password?
+                </a>
+
+              </div>
+
+
+              <div class="password-wrapper">
+
+                <input
+                  id="loginPassword"
+                  type="password"
+                  placeholder="Enter your password"
+                  required
+                >
+
+                <button
+                  type="button"
+                  class="password-toggle"
+                  data-target="loginPassword"
+                >
+                  👁
+                </button>
+
+              </div>
+
+            </div>
+
+
+            <label class="checkbox-row">
+
+              <input
+                type="checkbox"
+              >
+
+              <span>
+                Remember me
+              </span>
+
+            </label>
+
+
+            <button
+              type="submit"
+              class="primary-button"
+            >
+              Sign In to FitSync
+            </button>
+
+
+          </form>
+
+
+          <p class="switch-message">
+
+            New to FitSync?
+
+            <button
+              type="button"
+              data-switch="signup"
+            >
+              Create free account
+            </button>
+
+          </p>
+
+
+        </section>
+
+
+        <!-- =========================
+             SIGNUP
+        ========================== -->
+
+        <section
+          class="auth-view"
+          id="signupView"
+        >
+
+
+          <div class="auth-heading">
+
+            <h2>
+              Create Your FitSync Account
+            </h2>
+
+            <p id="stepDescription">
+              Step 1 of 3 — Account
+            </p>
+
+          </div>
+
+
+          <!-- STEP INDICATOR -->
+
+          <div class="step-indicator">
+
+
+            <div class="step-item active">
+
+              <div class="step-circle">
+                👤
+              </div>
+
+              <span>
+                Account
+              </span>
+
+            </div>
+
+
+            <div class="step-line"></div>
+
+
+            <div class="step-item">
+
+              <div class="step-circle">
+                📏
+              </div>
+
+              <span>
+                Body & Goal
+              </span>
+
+            </div>
+
+
+            <div class="step-line"></div>
+
+
+            <div class="step-item">
+
+              <div class="step-circle">
+                🎯
+              </div>
+
+              <span>
+                Lifestyle
+              </span>
+
+            </div>
+
+
+          </div>
+
+
+          <form id="signupForm">
+
+
+            <!-- =========================
+                 STEP 1
+            ========================== -->
+
+            <div
+              class="form-step active"
+              data-step="1"
+            >
+
+
+              <div class="form-grid">
+
+
+                <div class="form-group full-width">
+
+                  <label for="fullName">
+                    Full Name *
+                  </label>
+
+                  <input
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    placeholder="Enter your full name"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="email">
+                    Email Address *
+                  </label>
+
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="password">
+                    Password *
+                  </label>
+
+                  <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Minimum 8 characters"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="confirmPassword">
+                    Confirm Password *
+                  </label>
+
+                  <input
+                    id="confirmPassword"
+                    name="confirmPassword"
+                    type="password"
+                    placeholder="Repeat password"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="phone">
+                    Phone Number
+                  </label>
+
+                  <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="+91 98765 43210"
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="gender">
+                    Gender *
+                  </label>
+
+                  <select
+                    id="gender"
+                    name="gender"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="male">
+                      Male
+                    </option>
+
+                    <option value="female">
+                      Female
+                    </option>
+
+                    <option value="other">
+                      Other
+                    </option>
+
+                    <option value="prefer-not-to-say">
+                      Prefer not to say
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="dob">
+                    Date of Birth *
+                  </label>
+
+                  <small>
+                    Used to calculate age and personalize fitness targets.
+                  </small>
+
+                  <input
+                    id="dob"
+                    name="dob"
+                    type="date"
+                    required
+                  >
+
+                </div>
+
+
+              </div>
+
+
+              <button
+                type="button"
+                class="primary-button next-button"
+              >
+                Continue →
+              </button>
+
+
+            </div>
+
+
+            <!-- =========================
+                 STEP 2
+            ========================== -->
+
+            <div
+              class="form-step"
+              data-step="2"
+            >
+
+
+              <div class="info-box">
+
+                📏
+
+                <span>
+                  Enter your current measurements and primary fitness goal.
+                  Height and weight are required. Other measurements are optional.
+                </span>
+
+              </div>
+
+
+              <div class="form-grid">
+
+
+                <div class="form-group">
+
+                  <label for="height">
+                    Height (cm) *
+                  </label>
+
+                  <input
+                    id="height"
+                    name="height"
+                    type="number"
+                    min="100"
+                    max="250"
+                    placeholder="175"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="weight">
+                    Weight (kg) *
+                  </label>
+
+                  <input
+                    id="weight"
+                    name="weight"
+                    type="number"
+                    min="30"
+                    max="300"
+                    step="0.1"
+                    placeholder="75"
+                    required
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="chest">
+                    Chest (cm)
+                  </label>
+
+                  <input
+                    id="chest"
+                    name="chest"
+                    type="number"
+                    placeholder="95"
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="waist">
+                    Waist (cm)
+                  </label>
+
+                  <input
+                    id="waist"
+                    name="waist"
+                    type="number"
+                    placeholder="82"
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="hip">
+                    Hip (cm)
+                  </label>
+
+                  <input
+                    id="hip"
+                    name="hip"
+                    type="number"
+                    placeholder="96"
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="neck">
+                    Neck (cm)
+                  </label>
+
+                  <input
+                    id="neck"
+                    name="neck"
+                    type="number"
+                    placeholder="38"
+                  >
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="bodyFat">
+                    Body Fat % (if known)
+                  </label>
+
+                  <small>
+                    Leave blank if unknown.
+                  </small>
+
+                  <input
+                    id="bodyFat"
+                    name="bodyFat"
+                    type="number"
+                    min="2"
+                    max="70"
+                    step="0.1"
+                    placeholder="Optional"
+                  >
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="fitnessGoal">
+                    Primary Fitness Goal *
+                  </label>
+
+                  <select
+                    id="fitnessGoal"
+                    name="fitnessGoal"
+                    required
+                  >
+
+                    <option value="">
+                      Select your primary goal
+                    </option>
+
+                    <option value="fat-loss">
+                      Lose Fat
+                    </option>
+
+                    <option value="maintain">
+                      Maintain Weight
+                    </option>
+
+                    <option value="muscle-gain">
+                      Build Muscle
+                    </option>
+
+                    <option value="strength">
+                      Increase Strength
+                    </option>
+
+                    <option value="general-fitness">
+                      Improve General Fitness
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="targetWeight">
+                    Target Weight (kg)
+                  </label>
+
+                  <input
+                    id="targetWeight"
+                    name="targetWeight"
+                    type="number"
+                    step="0.1"
+                    placeholder="Optional"
+                  >
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="experience">
+                    Training Experience *
+                  </label>
+
+                  <select
+                    id="experience"
+                    name="experience"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="beginner">
+                      Beginner
+                    </option>
+
+                    <option value="intermediate">
+                      Intermediate
+                    </option>
+
+                    <option value="advanced">
+                      Advanced
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+              </div>
+
+
+              <div class="form-navigation">
+
+                <button
+                  type="button"
+                  class="secondary-button back-button"
+                >
+                  ← Back
+                </button>
+
+                <button
+                  type="button"
+                  class="primary-button next-button"
+                >
+                  Continue →
+                </button>
+
+              </div>
+
+
+            </div>
+
+
+            <!-- =========================
+                 STEP 3
+            ========================== -->
+
+            <div
+              class="form-step"
+              data-step="3"
+            >
+
+
+              <div class="form-grid">
+
+
+                <div class="form-group">
+
+                  <label for="activityLevel">
+                    Daily Activity Level *
+                  </label>
+
+                  <select
+                    id="activityLevel"
+                    name="activityLevel"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="sedentary">
+                      Sedentary
+                    </option>
+
+                    <option value="light">
+                      Lightly Active
+                    </option>
+
+                    <option value="moderate">
+                      Moderately Active
+                    </option>
+
+                    <option value="very-active">
+                      Very Active
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="workoutDays">
+                    Workout Days Per Week *
+                  </label>
+
+                  <select
+                    id="workoutDays"
+                    name="workoutDays"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="1">
+                      1 Day
+                    </option>
+
+                    <option value="2">
+                      2 Days
+                    </option>
+
+                    <option value="3">
+                      3 Days
+                    </option>
+
+                    <option value="4">
+                      4 Days
+                    </option>
+
+                    <option value="5">
+                      5 Days
+                    </option>
+
+                    <option value="6">
+                      6 Days
+                    </option>
+
+                    <option value="7">
+                      7 Days
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="workoutDuration">
+                    Preferred Workout Duration
+                  </label>
+
+                  <select
+                    id="workoutDuration"
+                    name="workoutDuration"
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="30">
+                      30 minutes
+                    </option>
+
+                    <option value="45">
+                      45 minutes
+                    </option>
+
+                    <option value="60">
+                      60 minutes
+                    </option>
+
+                    <option value="90">
+                      90+ minutes
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="equipment">
+                    Equipment Access *
+                  </label>
+
+                  <select
+                    id="equipment"
+                    name="equipment"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="gym">
+                      Full Gym
+                    </option>
+
+                    <option value="home-basic">
+                      Basic Home Equipment
+                    </option>
+
+                    <option value="bodyweight">
+                      Bodyweight Only
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="dietPreference">
+                    Diet Preference *
+                  </label>
+
+                  <select
+                    id="dietPreference"
+                    name="dietPreference"
+                    required
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="vegetarian">
+                      Vegetarian
+                    </option>
+
+                    <option value="non-vegetarian">
+                      Non-Vegetarian
+                    </option>
+
+                    <option value="vegan">
+                      Vegan
+                    </option>
+
+                    <option value="eggetarian">
+                      Eggetarian
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                  <label for="mealsPerDay">
+                    Preferred Meals Per Day
+                  </label>
+
+                  <select
+                    id="mealsPerDay"
+                    name="mealsPerDay"
+                  >
+
+                    <option value="">
+                      Select
+                    </option>
+
+                    <option value="3">
+                      3 Meals
+                    </option>
+
+                    <option value="4">
+                      4 Meals
+                    </option>
+
+                    <option value="5">
+                      5 Meals
+                    </option>
+
+                    <option value="6">
+                      6 Meals
+                    </option>
+
+                  </select>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="allergies">
+                    Allergies or Foods to Avoid
+                  </label>
+
+                  <textarea
+                    id="allergies"
+                    name="allergies"
+                    placeholder="Example: peanuts, lactose, shellfish..."
+                  ></textarea>
+
+                </div>
+
+
+                <div class="form-group full-width">
+
+                  <label for="limitations">
+                    Injuries or Physical Limitations
+                  </label>
+
+                  <textarea
+                    id="limitations"
+                    name="limitations"
+                    placeholder="Optional. Add information relevant to exercise selection."
+                  ></textarea>
+
+                </div>
+
+
+              </div>
+
+
+              <label class="checkbox-row consent-row">
+
+                <input
+                  type="checkbox"
+                  id="terms"
+                  required
+                >
+
+                <span>
+                  I confirm that the information provided is accurate
+                  and agree to the Terms and Privacy Policy.
+                </span>
+
+              </label>
+
+
+              <div class="form-navigation">
+
+                <button
+                  type="button"
+                  class="secondary-button back-button"
+                >
+                  ← Back
+                </button>
+
+                <button
+                  type="submit"
+                  class="primary-button"
+                >
+                  Create My Account →
+                </button>
+
+              </div>
+
+
+            </div>
+
+
+          </form>
+
+
+          <p class="switch-message">
+
+            Already have an account?
+
+            <button
+              type="button"
+              data-switch="signin"
+            >
+              Sign in
+            </button>
+
+          </p>
+
+
+        </section>
+
+
+      </div>
+
+
+    </main>
+
+
+  </div>
+
+
+  <script src="auth.js"></script>
+
+</body>
+
+</html>
